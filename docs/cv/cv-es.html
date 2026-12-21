@@ -27,9 +27,9 @@
       Federation para el home banking del Banco de Venezuela —una plataforma de marca blanca diseñada para más de 10
       millones de usuarios— y lideré técnicamente su desarrollo web. Con
       capacidad full stack (Node.js, APIs REST, SQL) para diagnosticar y resolver problemas de punta a punta —del
-      frontend a las APIs y la base de datos—, y con productos propios construidos de cero: Citavek, un SaaS de
-      reservas en producción con negocios pagando; DEMACHOS, un e-commerce sobre mi propia base white-label, y
-      Stockvek, un ERP ligero en desarrollo.
+      frontend a las APIs y la base de datos—, y con productos propios construidos de cero y en producción: Stockvek,
+      un ERP en la nube que usan 2 negocios; Citavek, un SaaS de reservas con negocios pagando, y vek-ecommerce, mi
+      base white-label de tiendas en línea.
     </p>
 
     <h2>Habilidades técnicas</h2>
@@ -41,18 +41,22 @@
       </p>
       <p>
         <strong>Backend &amp; datos:</strong> Node.js (NestJS, Express), APIs REST, SQL, PostgreSQL, Oracle, Prisma,
-        Laravel/PHP, SOAP, Webhooks
+        Laravel/PHP, SOAP, Webhooks, pg-boss, Upstash (Redis, QStash), Resend
+      </p>
+      <p>
+        <strong>Pruebas:</strong> Vitest (unitarias e integración), Playwright (E2E y accesibilidad con axe), fast-check,
+        cobertura
       </p>
       <p>
         <strong>Arquitectura &amp; prácticas:</strong> Clean / Hexagonal Architecture, Monolito modular, Vertical Slice,
         Multi-tenant, Row-Level Security, Outbox, White-label, SOLID, Patrones de diseño, Clean Code
       </p>
       <p>
-        <strong>Infraestructura &amp; tooling:</strong> Docker, Kubernetes, AWS (EC2, S3), Vercel, cPanel, Git/GitHub,
+        <strong>Infraestructura &amp; tooling:</strong> Docker, Kubernetes, AWS (EC2, S3), Vercel, Neon, Railway, Git/GitHub,
         Sentry, CI/CD, Agile/Scrum
       </p>
       <p>
-        <strong>Otros:</strong> React Native, MongoDB, Figma, Cloudinary, Wompi, Mercado Pago, WhatsApp Cloud API, Desarrollo asistido por IA
+        <strong>Otros:</strong> React Native, MongoDB, Figma, Cloudinary, Wompi, Mercado Pago, WhatsApp Cloud API, Claude Code
       </p>
     </div>
 
@@ -129,64 +133,62 @@
           análisis crediticio y validación de riesgo.
         </li>
         <li>
-          Desplegué a producción en servidores internos, cPanel (React JS y Laravel) y AWS, y publiqué las apps móviles en
-          las tiendas de Apple y Android.
-        </li>
-        <li>
-          Di soporte a aplicativos internos y externos —corrección de errores, mejoras y mantenimiento evolutivo— y
-          documenté en detalle los desarrollos y procesos.
+          Desplegué a producción en servidores internos, cPanel y AWS; di soporte y mantenimiento evolutivo, y documenté
+          los desarrollos y procesos.
         </li>
       </ul>
     </section>
 
     <h2>Proyectos propios</h2>
     <section class="role">
+      <h3>Stockvek — ERP en la nube para pymes (en producción, 2 negocios)</h3>
+      <p class="meta"><span>Producto propio · familia Vek</span><span>Oct 2026 – hoy</span></p>
+      <ul>
+        <li>
+          ERP multi-tenant que diseñé y construí: inventario multi-sede con kardex, compras, ventas y POS, caja, cartera,
+          cotizaciones y reportes. En producción desde noviembre de 2026; sigo agregando funciones.
+        </li>
+        <li>
+          Monolito modular hexagonal con Next.js 16, Prisma 7 y PostgreSQL con Row-Level Security; worker con pg-boss y
+          outbox; listas virtualizadas pensadas para 100.000 productos y lectura de códigos de barras con la cámara.
+        </li>
+        <li>
+          Más de 500 archivos de pruebas: Vitest (unitarias, integración y rendimiento; pruebas basadas en propiedades) y
+          Playwright con axe. Decisiones registradas en más de 100 ADR.
+        </li>
+      </ul>
+    </section>
+    <section class="role">
       <h3>Citavek — SaaS multi-tenant de reservas y agenda (en producción, con clientes pagando)</h3>
-      <p class="meta"><span>Producto propio · citavek.com</span><span></span></p>
+      <p class="meta"><span>Producto propio · citavek.com</span><span>Jun 2026 – hoy</span></p>
       <ul>
         <li>
-          Definí el producto y su arquitectura hexagonal multi-tenant y lo construí de punta a punta con Next.js 16,
-          PostgreSQL, Prisma 7 y Better Auth. Hoy lo vendo y lo opero: 2 negocios pagan su plan y hay 20 posibles
-          clientes en proceso.
+          Definí el producto y su arquitectura hexagonal multi-tenant y lo construí con Next.js 16, PostgreSQL, Prisma 7
+          y Better Auth. Lo vendo y lo opero: 2 negocios pagan su plan y hay 20 posibles clientes en proceso.
         </li>
         <li>
-          Para barberías, salones, spas y uñas: tienda de reservas con cinco plantillas, agenda, caja, comisiones,
-          reporte mensual y torre de control.
-        </li>
-        <li>
-          WhatsApp automático con la API oficial de Meta (recordatorio con confirmación que libera el cupo y avisos al
-          negocio), avisos push como PWA y planes Básico y Premium con cobro recurrente en Mercado Pago.
-        </li>
-        <li>
-          Uso asistentes de IA como herramienta de apoyo; la implementación y la revisión del código las realizo
-          manualmente antes de integrarlo.
+          Para barberías, salones y spas: reservas con cinco plantillas, agenda, caja, comisiones y reportes; WhatsApp
+          automático con la API oficial de Meta, avisos push como PWA y planes con cobro recurrente en Mercado Pago.
         </li>
       </ul>
     </section>
     <section class="role">
-      <h3>DEMACHOS — E-commerce sobre mi base white-label (casi listo para producción)</h3>
-      <p class="meta"><span>Base propia vek-ecommerce · demachos.vercel.app</span><span></span></p>
+      <h3>vek-ecommerce — Base white-label de tiendas en línea</h3>
+      <p class="meta"><span>Producto propio · tiendas DEMACHOS e iSmart House</span><span>Oct 2026 – hoy</span></p>
       <ul>
         <li>
-          Extraje vek-ecommerce de KYZZ, mi tienda de moda: una base white-label donde cada cliente es un repositorio
-          creado desde un tag de la plantilla y las mejoras genéricas vuelven a ella.
+          Extraje la base de KYZZ, mi tienda de moda: cada tienda es un repositorio creado desde un tag de la plantilla
+          y recibe sus mejoras genéricas. Dos tiendas, DEMACHOS e iSmart House, listas para vender.
         </li>
         <li>
-          Primera tienda, de una distribuidora de barbería: Wompi, contraentrega, panel de pedidos y stock de más de 900
-          referencias sincronizado con el ERP EFFI por webhook. Más de 1.100 pruebas automatizadas.
+          Wompi y contraentrega; en DEMACHOS, stock de más de 900 referencias sincronizado con el ERP EFFI por webhook.
+          Pruebas con Vitest (más de 1.100 en DEMACHOS, con umbrales de cobertura) y Playwright.
         </li>
       </ul>
     </section>
-    <section class="role">
-      <h3>Stockvek — ERP ligero de inventario y facturación (en desarrollo)</h3>
-      <p class="meta"><span>Producto propio · familia Vek</span><span></span></p>
-      <ul>
-        <li>
-          SaaS multi-tenant para pymes: monolito modular hexagonal con Row-Level Security y outbox. Ya tiene catálogo,
-          precios e inventario multi-sede con kardex; siguen el punto de venta, la caja y la facturación DIAN.
-        </li>
-      </ul>
-    </section>
+    <p>
+      Desarrollo con Claude Code: defino la arquitectura y las reglas, reviso cada cambio y lo cubro con pruebas.
+    </p>
 
     <h2>Educación</h2>
     <p class="inline">
@@ -196,8 +198,8 @@
 
     <h2>Certificaciones</h2>
     <p>
-      <strong style="color: #1f3a5f">Platzi:</strong> Next.js Avanzado (ene 2026) · React Avanzado (feb 2026) · Backend
-      con NestJS (mar 2026) · Backend con Express.js (mar 2026)
+      <strong style="color: #1f3a5f">Platzi:</strong> Next.js Avanzado, React Avanzado, Backend con NestJS y Backend
+      con Express.js (ene – mar 2026)
     </p>
 
     <h2>Idiomas</h2>
