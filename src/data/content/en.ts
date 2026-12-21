@@ -21,7 +21,7 @@ export const en = {
       projects: {
         title: "Projects",
         description:
-          "My own products, from idea to paying customers: Citavek, a booking SaaS with paying businesses; DEMACHOS, e-commerce on my white-label base; Stockvek, a lightweight ERP in development; and KYZZ.",
+          "My own products, from idea to paying customers: Citavek, a booking SaaS with paying businesses; DEMACHOS, e-commerce on my white-label base; Stockvek, a cloud ERP in production with 2 businesses; and KYZZ.",
       },
       contact: {
         title: "Contact",
@@ -72,7 +72,7 @@ export const en = {
         page: "projects",
         anchor: "demachos",
       },
-      { title: "Stockvek", subtitle: "Lightweight ERP · In development", tone: "paper", page: "projects", anchor: "stockvek" },
+      { title: "Stockvek", subtitle: "Cloud ERP · In production", tone: "paper", page: "projects", anchor: "stockvek" },
     ],
     capabilities: [
       {
@@ -432,10 +432,10 @@ export const en = {
     stockvek: {
       anchor: "stockvek",
       label: "03 · Stockvek",
-      status: { label: "In development", tone: "soon" },
+      status: { label: "In production · 2 businesses", tone: "live" },
       titleLines: ["Lightweight ERP", "for stock and sales"],
       summary:
-        "The second product of the Vek family: inventory, purchasing, sales, cash register, DIAN e-invoicing and profitability for Colombian SMEs that sell products. It is a generic multi-tenant SaaS: differences between businesses are solved with configuration, not code. The first pilot is a wholesale confectionery.",
+        "The second product of the Vek family: inventory, purchasing, sales, cash register, DIAN e-invoicing and profitability for Colombian SMEs that sell products. It is a generic multi-tenant SaaS: differences between businesses are solved with configuration, not code. In production since November 2026 with 2 businesses, and I keep adding features.",
       stack: [
         { label: "Modular monolith", tone: "ink" },
         { label: "Hexagonal", tone: "neutral" },
@@ -463,8 +463,12 @@ export const en = {
             note: "Insert-only stock ledger, balances and average cost, adjustments, blind stock counts, internal use and two-step transfers between branches.",
           },
           {
+            title: "Sales and operations",
+            note: "Point of sale, cash register, receivables with collections, quotes, expenses and results reports, used by the businesses in production.",
+          },
+          {
             title: "What comes next",
-            note: "Excel importer for up to 200,000 rows, point of sale, cash-up with count, profit reports and DIAN e-invoicing.",
+            note: "Orders that reserve stock, offline cash register and DIAN e-invoicing.",
             emphasis: true,
           },
         ],

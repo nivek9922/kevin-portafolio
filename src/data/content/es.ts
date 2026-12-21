@@ -21,7 +21,7 @@ export const es = {
       projects: {
         title: "Proyectos",
         description:
-          "Productos propios, de la idea a clientes que pagan: Citavek, SaaS de reservas con negocios pagando; DEMACHOS, e-commerce sobre mi base white-label; Stockvek, ERP ligero en desarrollo; y KYZZ.",
+          "Productos propios, de la idea a clientes que pagan: Citavek, SaaS de reservas con negocios pagando; DEMACHOS, e-commerce sobre mi base white-label; Stockvek, ERP en la nube en producción con 2 negocios; y KYZZ.",
       },
       contact: {
         title: "Contacto",
@@ -72,7 +72,7 @@ export const es = {
         page: "projects",
         anchor: "demachos",
       },
-      { title: "Stockvek", subtitle: "ERP ligero · En desarrollo", tone: "paper", page: "projects", anchor: "stockvek" },
+      { title: "Stockvek", subtitle: "ERP en la nube · En producción", tone: "paper", page: "projects", anchor: "stockvek" },
     ],
     capabilities: [
       {
@@ -432,10 +432,10 @@ export const es = {
     stockvek: {
       anchor: "stockvek",
       label: "03 · Stockvek",
-      status: { label: "En desarrollo", tone: "soon" },
+      status: { label: "En producción · 2 negocios", tone: "live" },
       titleLines: ["ERP ligero", "de inventario y ventas"],
       summary:
-        "El segundo producto de la familia Vek: inventario, compras, ventas, caja, facturación electrónica DIAN y rentabilidad para pymes colombianas que venden productos. Es un SaaS multi-tenant genérico: las diferencias entre negocios se resuelven con configuración, no con código. El primer piloto es una dulcería mayorista.",
+        "El segundo producto de la familia Vek: inventario, compras, ventas, caja, facturación electrónica DIAN y rentabilidad para pymes colombianas que venden productos. Es un SaaS multi-tenant genérico: las diferencias entre negocios se resuelven con configuración, no con código. Está en producción desde noviembre de 2026 con 2 negocios, y sigo agregando funciones.",
       stack: [
         { label: "Monolito modular", tone: "ink" },
         { label: "Hexagonal", tone: "neutral" },
@@ -463,8 +463,12 @@ export const es = {
             note: "Kardex de solo inserciones, saldos y costo promedio, ajustes, toma física a ciegas, consumo interno y traslados en dos pasos entre sedes.",
           },
           {
+            title: "Ventas y operación",
+            note: "Punto de venta, caja, cartera con cobros, cotizaciones, gastos y reportes de resultados, en uso por los negocios en producción.",
+          },
+          {
             title: "Lo que sigue",
-            note: "Importador de Excel de hasta 200.000 filas, punto de venta, cierre de caja con arqueo, reportes de utilidad y facturación electrónica DIAN.",
+            note: "Pedidos que apartan existencias, caja sin internet y facturación electrónica DIAN.",
             emphasis: true,
           },
         ],
