@@ -27,9 +27,9 @@
       Module Federation for Banco de Venezuela's home banking — a white-label platform designed for 10+ million users —
       and technically led its web development. Full stack
       skills (Node.js, REST APIs, SQL) to diagnose and solve problems end to end — from the frontend to the APIs and the
-      database — plus products of my own built from scratch: Citavek, a booking SaaS in production with paying
-      businesses; DEMACHOS, an e-commerce store on my own white-label base; and Stockvek, a lightweight ERP in
-      development.
+      database — plus products of my own built from scratch and in production: Stockvek, a cloud ERP used by 2
+      businesses; Citavek, a booking SaaS with paying businesses; and vek-ecommerce, my white-label base for online
+      stores.
     </p>
 
     <h2>Technical skills</h2>
@@ -41,18 +41,22 @@
       </p>
       <p>
         <strong>Backend &amp; data:</strong> Node.js (NestJS, Express), REST APIs, SQL, PostgreSQL, Oracle, Prisma,
-        Laravel/PHP, SOAP, Webhooks
+        Laravel/PHP, SOAP, Webhooks, pg-boss, Upstash (Redis, QStash), Resend
+      </p>
+      <p>
+        <strong>Testing:</strong> Vitest (unit and integration), Playwright (E2E and accessibility with axe), fast-check,
+        coverage
       </p>
       <p>
         <strong>Architecture &amp; practices:</strong> Clean / Hexagonal Architecture, Modular monolith, Vertical Slice,
         Multi-tenancy, Row-Level Security, Outbox, White-label, SOLID, Design patterns, Clean Code
       </p>
       <p>
-        <strong>Infrastructure &amp; tooling:</strong> Docker, Kubernetes, AWS (EC2, S3), Vercel, cPanel, Git/GitHub,
+        <strong>Infrastructure &amp; tooling:</strong> Docker, Kubernetes, AWS (EC2, S3), Vercel, Neon, Railway, Git/GitHub,
         Sentry, CI/CD, Agile/Scrum
       </p>
       <p>
-        <strong>Other:</strong> React Native, MongoDB, Figma, Cloudinary, Wompi, Mercado Pago, WhatsApp Cloud API, AI-assisted development
+        <strong>Other:</strong> React Native, MongoDB, Figma, Cloudinary, Wompi, Mercado Pago, WhatsApp Cloud API, Claude Code
       </p>
     </div>
 
@@ -128,63 +132,62 @@
           validation.
         </li>
         <li>
-          Deployed to production on internal servers, cPanel (React JS and Laravel) and AWS, and published the mobile apps
-          to the Apple and Android stores.
-        </li>
-        <li>
-          Supported internal and external applications — bug fixes, improvements and ongoing maintenance — and documented
-          developments and processes in detail.
+          Deployed to production on internal servers, cPanel and AWS; provided support and ongoing maintenance, and
+          documented developments and processes.
         </li>
       </ul>
     </section>
 
     <h2>Own projects</h2>
     <section class="role">
+      <h3>Stockvek — Cloud ERP for small businesses (in production, 2 businesses)</h3>
+      <p class="meta"><span>Own product · Vek family</span><span>Oct 2026 – present</span></p>
+      <ul>
+        <li>
+          Multi-tenant ERP I designed and built: multi-branch inventory with a stock ledger, purchasing, sales and POS,
+          cash register, receivables, quotes and reports. In production since November 2026; I keep adding features.
+        </li>
+        <li>
+          Hexagonal modular monolith with Next.js 16, Prisma 7 and PostgreSQL Row-Level Security; a pg-boss worker and
+          an outbox; virtualised lists designed for 100,000 products and barcode scanning with the camera.
+        </li>
+        <li>
+          500+ test files: Vitest (unit, integration and performance; property-based tests) and Playwright with axe.
+          Decisions recorded in 100+ ADRs.
+        </li>
+      </ul>
+    </section>
+    <section class="role">
       <h3>Citavek — Multi-tenant booking and scheduling SaaS (in production, paying customers)</h3>
-      <p class="meta"><span>Own product · citavek.com</span><span></span></p>
+      <p class="meta"><span>Own product · citavek.com</span><span>Jun 2026 – present</span></p>
       <ul>
         <li>
-          Defined the product and its multi-tenant hexagonal architecture and built it end to end with Next.js 16,
-          PostgreSQL, Prisma 7 and Better Auth. I now sell and run it: 2 businesses pay for a plan and 20 prospects are
-          in the pipeline.
+          Defined the product and its multi-tenant hexagonal architecture and built it with Next.js 16, PostgreSQL,
+          Prisma 7 and Better Auth. I sell and run it: 2 businesses pay for a plan and 20 prospects are in the pipeline.
         </li>
         <li>
-          For barbershops, salons, spas and nail studios: a booking store per business with five templates, schedules
-          per professional, cash-up, commissions, no-shows, a monthly report and a control tower with platform telemetry.
-        </li>
-        <li>
-          Automated WhatsApp through Meta's official API (a reminder to confirm that frees the slot, and alerts to the
-          business), push notifications as a PWA, and Basic and Premium plans with recurring billing on Mercado Pago.
-        </li>
-        <li>I use AI assistants as a support tool; I implement and review the code myself before merging it.</li>
-      </ul>
-    </section>
-    <section class="role">
-      <h3>DEMACHOS — E-commerce on my white-label base (almost ready for production)</h3>
-      <p class="meta"><span>Own vek-ecommerce base · demachos.vercel.app</span><span></span></p>
-      <ul>
-        <li>
-          Extracted vek-ecommerce from KYZZ, my fashion store: a white-label base where each client is a repository
-          created from a template tag and generic improvements flow back to it.
-        </li>
-        <li>
-          First store, for a barber-supply distributor: Wompi checkout, cash on delivery, an orders and collections
-          panel, and stock and prices for 900+ SKUs synced with the EFFI ERP through a signed webhook. 1,100+ automated
-          tests.
+          For barbershops, salons and spas: bookings with five templates, schedules, cash-up, commissions and reports;
+          automated WhatsApp through Meta's official API, PWA push notifications and recurring billing on Mercado Pago.
         </li>
       </ul>
     </section>
     <section class="role">
-      <h3>Stockvek — Lightweight inventory and invoicing ERP (in development)</h3>
-      <p class="meta"><span>Own product · Vek family</span><span></span></p>
+      <h3>vek-ecommerce — White-label base for online stores</h3>
+      <p class="meta"><span>Own product · DEMACHOS and iSmart House stores</span><span>Oct 2026 – present</span></p>
       <ul>
         <li>
-          Multi-tenant SaaS for SMEs that sell products: a hexagonal modular monolith with PostgreSQL Row-Level Security
-          and an outbox with a worker. It already has a catalogue with unit conversion, price lists and multi-branch
-          inventory with a stock ledger and transfers; point of sale, cash register and DIAN e-invoicing come next.
+          Extracted the base from KYZZ, my fashion store: each store is a repository created from a template tag that
+          receives its generic improvements. Two stores, DEMACHOS and iSmart House, ready to sell.
+        </li>
+        <li>
+          Wompi and cash on delivery; in DEMACHOS, stock for 900+ SKUs synced with the EFFI ERP through a webhook. Tested
+          with Vitest (1,100+ tests in DEMACHOS, with coverage thresholds) and Playwright.
         </li>
       </ul>
     </section>
+    <p>
+      I develop with Claude Code: I define the architecture and the rules, review every change and cover it with tests.
+    </p>
 
     <h2>Education</h2>
     <p class="inline">
@@ -194,8 +197,8 @@
 
     <h2>Certifications</h2>
     <p>
-      <strong style="color: #1f3a5f">Platzi:</strong> Advanced Next.js (Jan 2026) · Advanced React (Feb 2026) · Backend
-      with NestJS (Mar 2026) · Backend with Express.js (Mar 2026)
+      <strong style="color: #1f3a5f">Platzi:</strong> Advanced Next.js, Advanced React, Backend with NestJS and Backend
+      with Express.js (Jan – Mar 2026)
     </p>
 
     <h2>Languages</h2>
